@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "username": "alice",
+      "real_name": "Alice Johnson",
+      "public_key": "AlicePublicKeyExample",
+      "private_key": "AlicePrivateKeyExample"
+    },
+    {
+      "username": "bob",
+      "real_name": "Bob Smith",
+      "public_key": "BobPublicKeyExample",
+      "private_key": "BobPrivateKeyExample"
+    }
+  ],
+  "messages": [
+    {
+      "id": "m1",
+      "sender": "alice",
+      "receiver": "bob",
+      "content": "Hello Bob, this is a signed message.",
+      "signature": "",
+      "hash": ""
+    }
+  ]
+}
